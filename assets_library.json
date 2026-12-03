@@ -1,0 +1,266 @@
+{
+  "version": "10.0.0",
+  "repository": "https://github.com/yousefmarwanfayed-create/Personality-positions-",
+  "branch": "main",
+  "pose_count": 15,
+  "last_synced_at": "2026-12-01T15:13:18.563658+00:00",
+  "character_poses": {
+    "arms_crossed": {
+      "id": "arms_crossed",
+      "name": "arms_crossed",
+      "url": "https://raw.githubusercontent.com/yousefmarwanfayed-create/Personality-positions-/refs/heads/main/arms_crossed.png",
+      "type": "character_pose",
+      "description": "Crossed arms pose indicating skepticism, firm stance, or deliberate evaluation",
+      "tags": [
+        "doubt",
+        "skepticism",
+        "firm",
+        "authority",
+        "challenge",
+        "شك",
+        "تحدي",
+        "حزم",
+        "رفض"
+      ]
+    },
+    "confused": {
+      "id": "confused",
+      "name": "confused",
+      "url": "https://raw.githubusercontent.com/yousefmarwanfayed-create/Personality-positions-/refs/heads/main/confused.png",
+      "type": "character_pose",
+      "description": "Confused or puzzled expression indicating uncertainty, paradox, or a tricky question",
+      "tags": [
+        "confused",
+        "puzzle",
+        "paradox",
+        "question",
+        "uncertain",
+        "حيرة",
+        "غريب",
+        "كيف",
+        "لماذا",
+        "لغز"
+      ]
+    },
+    "explain_open": {
+      "id": "explain_open",
+      "name": "explain_open",
+      "url": "https://raw.githubusercontent.com/yousefmarwanfayed-create/Personality-positions-/refs/heads/main/explain_open.png",
+      "type": "character_pose",
+      "description": "Open-palm explaining gesture suitable for clear breakdowns, walkthroughs, and points",
+      "tags": [
+        "explain",
+        "breakdown",
+        "walkthrough",
+        "details",
+        "steps",
+        "شرح",
+        "تفصيل",
+        "خطوات",
+        "توضيح"
+      ]
+    },
+    "fist_power": {
+      "id": "fist_power",
+      "name": "fist_power",
+      "url": "https://raw.githubusercontent.com/yousefmarwanfayed-create/Personality-positions-/refs/heads/main/fist_power.png",
+      "type": "character_pose",
+      "description": "Raised fist gesture symbolizing determination, high energy, breakthrough, or strong emphasis",
+      "tags": [
+        "power",
+        "determination",
+        "climax",
+        "energy",
+        "breakthrough",
+        "قوة",
+        "عزيمة",
+        "حماس",
+        "إنجاز",
+        "تأكيد"
+      ]
+    },
+    "full_body_shrug": {
+      "id": "full_body_shrug",
+      "name": "full_body_shrug",
+      "url": "https://raw.githubusercontent.com/yousefmarwanfayed-create/Personality-positions-/refs/heads/main/full_body_shrug.png",
+      "type": "character_pose",
+      "description": "Full-body shrug pose for broad uncertainty, open possibilities, or casual 'who knows' moments",
+      "tags": [
+        "shrug",
+        "who knows",
+        "possibilities",
+        "maybe",
+        "من يدري",
+        "احتمالات",
+        "ربما"
+      ]
+    },
+    "idea_finger": {
+      "id": "idea_finger",
+      "name": "idea_finger",
+      "url": "https://raw.githubusercontent.com/yousefmarwanfayed-create/Personality-positions-/refs/heads/main/idea_finger.png",
+      "type": "character_pose",
+      "description": "Index finger raised in an 'aha!' or insight moment when introducing a key idea or tip",
+      "tags": [
+        "idea",
+        "insight",
+        "tip",
+        "aha",
+        "solution",
+        "فكرة",
+        "نصيحة",
+        "حل",
+        "معلومة"
+      ]
+    },
+    "peace": {
+      "id": "peace",
+      "name": "peace",
+      "url": "https://raw.githubusercontent.com/yousefmarwanfayed-create/Personality-positions-/refs/heads/main/peace.png",
+      "type": "character_pose",
+      "description": "Peace / victory sign pose for positive wrap-ups, light humor, or upbeat transitions",
+      "tags": [
+        "peace",
+        "wrap-up",
+        "humor",
+        "upbeat",
+        "victory",
+        "ختام",
+        "مرح",
+        "تفاؤل",
+        "نجاح"
+      ]
+    },
+    "point_across": {
+      "id": "point_across",
+      "name": "point_across",
+      "url": "https://raw.githubusercontent.com/yousefmarwanfayed-create/Personality-positions-/refs/heads/main/point_across.png",
+      "type": "character_pose",
+      "description": "Pointing across the frame toward callouts, charts, visual cards, or contrasting elements",
+      "tags": [
+        "point",
+        "across",
+        "contrast",
+        "compare",
+        "إشارة",
+        "مقارنة",
+        "عكس"
+      ]
+    },
+    "point_side": {
+      "id": "point_side",
+      "name": "point_side",
+      "url": "https://raw.githubusercontent.com/yousefmarwanfayed-create/Personality-positions-/refs/heads/main/point_side.png",
+      "type": "character_pose",
+      "description": "Side-pointing gesture directing viewer attention toward side annotations or supporting visuals",
+      "tags": [
+        "side",
+        "callout",
+        "visual",
+        "جانبي",
+        "تنويه",
+        "مشهد"
+      ]
+    },
+    "point_up": {
+      "id": "point_up",
+      "name": "point_up",
+      "url": "https://raw.githubusercontent.com/yousefmarwanfayed-create/Personality-positions-/refs/heads/main/point_up.png",
+      "type": "character_pose",
+      "description": "Upward pointing gesture for top takeaways, rising metrics, or key principles",
+      "tags": [
+        "up",
+        "rise",
+        "top",
+        "principle",
+        "صعود",
+        "ارتفاع",
+        "قاعدة",
+        "أهم"
+      ]
+    },
+    "point_viewer": {
+      "id": "point_viewer",
+      "name": "point_viewer",
+      "url": "https://raw.githubusercontent.com/yousefmarwanfayed-create/Personality-positions-/refs/heads/main/point_viewer.png",
+      "type": "character_pose",
+      "description": "Direct point toward the viewer for urgent callouts, direct questions, or personal emphasis",
+      "tags": [
+        "viewer",
+        "you",
+        "hook",
+        "attention",
+        "انتباه",
+        "أنت",
+        "سؤال مباشر",
+        "مهم"
+      ]
+    },
+    "present": {
+      "id": "present",
+      "name": "present",
+      "url": "https://raw.githubusercontent.com/yousefmarwanfayed-create/Personality-positions-/refs/heads/main/present.png",
+      "type": "character_pose",
+      "description": "Presenter gesture welcoming or introducing a topic, agenda, or demonstration",
+      "tags": [
+        "intro",
+        "welcome",
+        "present",
+        "topic",
+        "مقدمة",
+        "ترحيب",
+        "موضوع",
+        "بداية"
+      ]
+    },
+    "shrug": {
+      "id": "shrug",
+      "name": "shrug",
+      "url": "https://raw.githubusercontent.com/yousefmarwanfayed-create/Personality-positions-/refs/heads/main/shrug.png",
+      "type": "character_pose",
+      "description": "Upper-body shrug pose for ambiguity, trade-offs, or lighthearted dismissal",
+      "tags": [
+        "trade-off",
+        "ambiguity",
+        "dismiss",
+        "مفاضلة",
+        "غموض",
+        "ببساطة"
+      ]
+    },
+    "thinking": {
+      "id": "thinking",
+      "name": "thinking",
+      "url": "https://raw.githubusercontent.com/yousefmarwanfayed-create/Personality-positions-/refs/heads/main/thinking.png",
+      "type": "character_pose",
+      "description": "Thoughtful chin/head pose used during analysis, hypothesis testing, or deep reflection",
+      "tags": [
+        "think",
+        "analyze",
+        "hypothesis",
+        "reflect",
+        "تفكير",
+        "تحليل",
+        "تأمل",
+        "بحث"
+      ]
+    },
+    "thumbs_up": {
+      "id": "thumbs_up",
+      "name": "thumbs_up",
+      "url": "https://raw.githubusercontent.com/yousefmarwanfayed-create/Personality-positions-/refs/heads/main/thumbs_up.png",
+      "type": "character_pose",
+      "description": "Thumbs-up approval pose for confirmation, best practices, results, and encouraging endings",
+      "tags": [
+        "approve",
+        "best",
+        "result",
+        "conclusion",
+        "تأكيد",
+        "نتيجة",
+        "أفضل",
+        "خلاصة"
+      ]
+    }
+  }
+}
